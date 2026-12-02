@@ -1,0 +1,19 @@
+{
+  "bark": {
+    "key": "在这里填 Bark Key，或整段粘贴 https://api.day.app/你的Key",
+    "server": "https://api.day.app",
+    "group": "DeepSeek Harness",
+    "sound": "minuet",
+    "level": "timeSensitive"
+  },
+  "notify": {
+    "running": true,
+    "waiting": true,
+    "finished": true,
+    "fault": true
+  },
+  "cooldownMs": 5000,
+  "includeLastMessage": true,
+  "notifySubagent": false,
+  "timeoutMs": 8000
+}

@@ -1,0 +1,29 @@
+DeepSeek Harness 状态监测器 · 三步上手
+======================================
+
+【1】装插件（推荐，状态最准）
+  1. iPhone 装 Bark，复制 https://api.day.app/xxxx
+  2. cd dsh-status-bark
+     cp config.example.json config.json        （Windows 用 copy）
+     编辑 C:\Users\你\.dsh\dsh-status-bark\config.json，把 bark.key 填上
+  3. node test-push.mjs      → 手机收到就通了
+  4. dsh plugin --profile web add 本目录绝对路径\dsh-status-bark
+     桌面版把 web 换成 desktop
+  5. 重启 DSH
+
+【2】看状态灯（可选）
+  双击 启动.bat → 点「开始监控」
+  窗口会自动读插件的 state.json，不用再配进程/日志
+
+【3】没装插件时（兜底）
+  设置里改用「进程关键词」或「日志关键字」，旧用法仍然有效
+
+四个状态：运行中 / 等待处理 / 运行结束 / 运行故障
+判定来自 DSH 事件：turn/start、turn/end(completed)、
+turn/end(error/max-tokens/blocked)、approval/asked
+
+排错看这两个文件：
+  C:\Users\你\.dsh\dsh-status-bark\events.log    推送与状态流水
+  C:\Users\你\.dsh\dsh-status-bark\state.json    当前状态
+
+详见 README.md 与 dsh-status-bark\README.md

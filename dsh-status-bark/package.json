@@ -1,0 +1,38 @@
+{
+  "name": "dsh-status-bark",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 状态监测：运行中 / 等待处理 / 运行结束 / 运行故障，状态一变就用 Bark 推到 iPhone，并把状态写成 state.json 供桌面窗口读取。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "config.example.json",
+    "test-push.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notification",
+    "bark",
+    "push-notification",
+    "status",
+    "monitor"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

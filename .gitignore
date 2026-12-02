@@ -1,0 +1,22 @@
+# ===== 本地配置（含 Bark Key，绝不能提交）=====
+config.json
+dsh-status-bark/config.json
+*.local.json
+
+# ===== 运行态产物 =====
+*.log
+events.log
+state.json
+__pycache__/
+*.py[cod]
+
+# ===== 打包与构建 =====
+build/
+dist/
+*.spec
+*.zip
+
+# ===== 系统杂项 =====
+Thumbs.db
+.DS_Store
+desktop.ini

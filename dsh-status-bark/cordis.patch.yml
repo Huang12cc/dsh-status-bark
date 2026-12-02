@@ -1,0 +1,7 @@
+# dsh-status-bark —— DSH bundle patch
+#
+# 只挂一个 Host 侧插件：它订阅 session/event、approval/asked、
+# user-questions/request，判定运行状态并推送 Bark。
+- insert:
+    - id: dsh-status-bark
+      name: 'dsh-status-bark'
